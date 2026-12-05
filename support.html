@@ -28,7 +28,7 @@
 <h2>1. 読みとりを許可する</h2>
 <p>はじめに［ヘルスケアの読みとりを許可する］で、書き出したい項目の読みとりを許可します。あとからヘルスケア App の右上のプロフィール › プライバシーの［App］で変えられます。</p>
 <h2>2. 組み合わせをつくる</h2>
-<p>項目・期間・まとめ方（日ごと／1件ずつ）・形（CSV／JSON）・単位を選んで保存します。項目の横に直近 30 日の記録の数が出ます。</p>
+<p>項目・期間・まとめ方（日ごと／1件ずつ）・形（CSV／JSON）・単位を選んで保存します。iOS 版 1.1.0 からは、まとめ方に「1日1行の表」（日付が行、項目が列）が加わり、CSV の区切りを「;」（小数点は「,」）にもできます。項目の横に直近 30 日の記録の数が出ます。</p>
 <h2>3. 書き出す</h2>
 <p>［書き出す］を押すと、進みが出て、終わるとはじめの行を表の形で見せます。［共有する］で、ファイルに保存・メール・表計算の App など、送り先を選んでください。</p>
 <h2>よくあるご質問</h2>
@@ -37,7 +37,7 @@
 <h3>ロック中に自動で書き出せますか</h3>
 <p>できません。端末がロックされているあいだは、OS がヘルスケアのデータを読ませません。</p>
 <h3>歩数がヘルスケア App と違います</h3>
-<p>日ごとのまとめは、iPhone と Apple Watch の重なりを除いた OS の合計を使うので、ヘルスケア App と同じ数になります。1件ずつの記録には重なりも入ります。</p>
+<p>日ごとのまとめの合計には、iPhone と Apple Watch の重なりを除いた OS の統計を使います。1件ずつの記録には重なりも入るので、足すと多くなることがあります。日の区切りは端末のタイムゾーンの 0 時です。ヘルスケア App の表示といつも同じ数になるとは限りません。</p>
 <h2>お問い合わせ</h2>
 <p><a href="mailto:ryo.tsuzukihashi@tsuzukit.com">ryo.tsuzukihashi@tsuzukit.com</a>（日本語・英語）。健康や医療のご相談にはお答えできません。</p>
 </article>
@@ -60,7 +60,7 @@
 <h2>1. Allow reading</h2>
 <p>First, use the button to allow reading the Health items you want to export. You can change this later in your device's Health settings.</p>
 <h2>2. Make a preset</h2>
-<p>Choose items, period, summary (daily or each record), format (CSV or JSON) and units, then save. Each item shows its record count for the last 30 days.</p>
+<p>Choose items, period, summary (daily or each record), format (CSV or JSON) and units, then save. From iOS 1.1.0 there is also a one-row-per-day table (dates as rows, items as columns), and CSV can use ";" separators with "," decimals. Each item shows its record count for the last 30 days.</p>
 <h2>3. Export</h2>
 <p>Tap Export to see progress; when it finishes, the first rows appear as a table. Tap Share and choose where it goes: Files, Mail, a spreadsheet app and so on.</p>
 <h2>FAQ</h2>
@@ -69,7 +69,7 @@
 <h3>Can it export automatically while locked?</h3>
 <p>No. The system doesn't allow reading Health data while the device is locked.</p>
 <h3>Steps differ from the Health app</h3>
-<p>Daily summaries use the system total with iPhone and Apple Watch overlaps removed, matching the Health app. Each-record exports include the overlaps.</p>
+<p>Totals in daily summaries use system statistics with iPhone and Apple Watch overlaps removed. Each-record exports include the overlaps, so adding them up can give more. Days split at midnight in your device's time zone. The numbers are not guaranteed to always match what the Health app shows.</p>
 <h2>Contact</h2>
 <p><a href="mailto:ryo.tsuzukihashi@tsuzukit.com">ryo.tsuzukihashi@tsuzukit.com</a> (Japanese or English). We can't answer health or medical questions.</p>
 </article>
